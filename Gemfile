@@ -12,7 +12,7 @@ gem 'turbo-rails'
 # Background jobs
 gem 'redis', '~> 5.0'
 gem 'sidekiq', '~> 7.0'
-gem 'sidekiq-cron', '~> 1.12'
+gem 'sidekiq-cron', '~> 2.4'
 
 # Email parsing
 gem 'mail', '~> 2.8'
